@@ -1,0 +1,1 @@
+Aqui está uma lista de procedimentos que podem ser feitos no sistema pelos desenvolvedores:
